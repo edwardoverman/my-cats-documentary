@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  --doc-bg: #0a0a0c;
+  --doc-fg: #e8e4dc;
+  --doc-muted: #8a8578;
+  --doc-accent: #c9a227;
+}
+
+body {
+  @apply antialiased;
+}
